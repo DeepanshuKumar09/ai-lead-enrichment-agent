@@ -116,7 +116,7 @@ Create a `.env` file in the project root using `.env.example` as a template.
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.6-flash
 BROWSER_HEADLESS=true
 BROWSER_TIMEOUT=30000
 MAX_PAGES_PER_DOMAIN=6
