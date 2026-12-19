@@ -1,0 +1,130 @@
+{
+    "results": [
+        {
+            "domain": "postman.com",
+            "company_overview": "Postman is an API platform that simplifies each step of the API lifecycle and streamlines collaboration to create better APIs faster. The platform offers tools for API discovery, testing, mocking, monitoring, governance, and AI agent integration.",
+            "target_audience": [
+                "Developers and API engineers",
+                "Organizations building connected software via APIs",
+                "Teams developing and running AI agents"
+            ],
+            "contact_points": [
+                "help@postman.com",
+                "accommodations@postman.com"
+            ],
+            "leadership": [
+                {
+                    "name": "Abhinav Asthana",
+                    "role": "CEO and Co-Founder",
+                    "linkedin_url": null
+                },
+                {
+                    "name": "Ankit Sobti",
+                    "role": "CTO and Co-Founder",
+                    "linkedin_url": null
+                },
+                {
+                    "name": "Abhijit Kane",
+                    "role": "Product Architect and Co-Founder",
+                    "linkedin_url": null
+                }
+            ],
+            "confidence_score": 0.95,
+            "sources": [
+                "https://postman.com",
+                "https://postman.com/company/about-postman",
+                "https://postman.com/company/contact-us",
+                "https://www.postman.com/company/contact-sales",
+                "https://postman.com/company/careers",
+                "https://postman.com/company/press-media"
+            ],
+            "status": "success",
+            "error": null
+        },
+        {
+            "domain": "supabase.com",
+            "company_overview": "Supabase is an open-source backend platform that provides dedicated Postgres databases, authentication, storage, realtime capabilities, and edge functions for web and mobile applications. It enables developers, startups, and enterprises to build and scale applications efficiently with transparent developer tools.",
+            "target_audience": [
+                "Software developers and engineers",
+                "SaaS startups and application builders",
+                "Enterprise businesses requiring scalable database infrastructure and compliance features"
+            ],
+            "contact_points": [
+                "privacy@supabase.com",
+                "abuse@supabase.com",
+                "security@supabase.com",
+                "help-events@supabase.com"
+            ],
+            "leadership": [
+                {
+                    "name": "Tracy Lane",
+                    "role": "General Counsel",
+                    "linkedin_url": null
+                }
+            ],
+            "confidence_score": 0.85,
+            "sources": [
+                "https://supabase.com",
+                "https://supabase.com/company",
+                "https://supabase.com/contact-us",
+                "https://supabase.com/contact/sales",
+                "https://supabase.com/pricing",
+                "https://supabase.com/solutions/innovation-teams"
+            ],
+            "status": "success",
+            "error": null
+        },
+        {
+            "domain": "vapi.ai",
+            "company_overview": "Vapi provides a unified platform for building, testing, and deploying enterprise-grade AI voice agents. The platform handles voice infrastructure, real-time monitoring, and orchestration to allow organizations to scale calls with low latency.",
+            "target_audience": [
+                "Developers",
+                "Builders & early teams",
+                "Scaling teams in production",
+                "Enterprise businesses and Fortune 100 companies"
+            ],
+            "contact_points": [],
+            "leadership": [],
+            "confidence_score": 0.85,
+            "sources": [
+                "https://vapi.ai",
+                "https://vapi.ai/pricing",
+                "https://vapi.ai/agent-loop",
+                "https://vapi.ai/blog",
+                "https://vapi.ai/careers",
+                "https://vapi.ai/community"
+            ],
+            "status": "success",
+            "error": null
+        }
+    ],
+    "cost_summary": {
+        "total_input_tokens": 13360,
+        "total_output_tokens": 4259,
+        "total_tokens": 17619,
+        "total_estimated_cost_usd": 0.0146555,
+        "domains": {
+            "vapi.ai": {
+                "domain": "vapi.ai",
+                "input_tokens": 3007,
+                "output_tokens": 1293,
+                "total_tokens": 4300,
+                "estimated_cost_usd": 0.0041346
+            },
+            "supabase.com": {
+                "domain": "supabase.com",
+                "input_tokens": 6486,
+                "output_tokens": 1411,
+                "total_tokens": 7897,
+                "estimated_cost_usd": 0.0054733
+            },
+            "postman.com": {
+                "domain": "postman.com",
+                "input_tokens": 3867,
+                "output_tokens": 1555,
+                "total_tokens": 5422,
+                "estimated_cost_usd": 0.0050476
+            }
+        }
+    }
+}
